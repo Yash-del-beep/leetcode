@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/Yash-del-beep/leetcode/tree/main/0190-reverse-bits/) | Easy |
 | [0231-power-of-two](https://github.com/Yash-del-beep/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Yash-del-beep/leetcode/tree/main/0342-power-of-four/) | Easy |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/Yash-del-beep/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/Yash-del-beep/leetcode/tree/main/3226-number-of-bit-changes-to-make-two-integers-equal/) | Easy |
 ## Counting
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/Yash-del-beep/leetcode/tree/main/0274-h-index/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Yash-del-beep/leetcode/tree/main/0368-largest-divisible-subset/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Yash-del-beep/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Yash-del-beep/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Yash-del-beep/leetcode/tree/master/0141-linked-list-cycle) |
 | [0680-valid-palindrome-ii](https://github.com/Yash-del-beep/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1768-merge-strings-alternately](https://github.com/Yash-del-beep/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/Yash-del-beep/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Greedy
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Yash-del-beep/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Yash-del-beep/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Yash-del-beep/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1929-concatenation-of-array](https://github.com/Yash-del-beep/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/Yash-del-beep/leetcode/tree/main/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Yash-del-beep/leetcode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
@@ -210,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Yash-del-beep/leetcode/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Yash-del-beep/leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Yash-del-beep/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/Yash-del-beep/leetcode/tree/main/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
 ## Brainteaser
@@ -341,4 +346,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Yash-del-beep/leetcode/tree/main/0069-sqrtx/) | Easy |
+## Meet in the Middle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 <!---LeetCode Topics End-->
