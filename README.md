@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Yash-del-beep/leetcode/tree/master/0496-next-greater-element-i) |
 | [0877-stone-game](https://github.com/Yash-del-beep/leetcode/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/Yash-del-beep/leetcode/tree/main/0994-rotting-oranges/) | Medium |
+| [1046-last-stone-weight](https://github.com/Yash-del-beep/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Yash-del-beep/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Yash-del-beep/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1046-last-stone-weight](https://github.com/Yash-del-beep/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 ## Bucket Sort
