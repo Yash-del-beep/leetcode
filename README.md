@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Yash-del-beep/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/Yash-del-beep/leetcode/tree/main/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Yash-del-beep/leetcode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Yash-del-beep/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -405,4 +406,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Yash-del-beep/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
 <!---LeetCode Topics End-->
