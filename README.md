@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1755-closest-subsequence-sum](https://github.com/Yash-del-beep/leetcode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1768-merge-strings-alternately](https://github.com/Yash-del-beep/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/Yash-del-beep/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leetcode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Yash-del-beep/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leetcode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/Yash-del-beep/leetcode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leetcode/tree/main/3034-number-of-subarrays-that-match-a-pattern-i/) | Medium |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Yash-del-beep/leetcode/tree/master/0258-add-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/Yash-del-beep/leetcode/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Yash-del-beep/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leetcode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [3360-stone-removal-game](https://github.com/Yash-del-beep/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Number Theory
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Yash-del-beep/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
+| [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leetcode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/Yash-del-beep/leetcode/tree/main/2542-maximum-subsequence-score/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
