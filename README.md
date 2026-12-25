@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/Yash-del-beep/leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [2999-count-the-number-of-powerful-integers](https://github.com/Yash-del-beep/leetcode/tree/main/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3227-vowels-game-in-a-string](https://github.com/Yash-del-beep/leetcode/tree/master/3227-vowels-game-in-a-string) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Yash-del-beep/leetcode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 | [3498-reverse-degree-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/Yash-del-beep/leetcode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Yash-del-beep/leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Yash-del-beep/leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2999-count-the-number-of-powerful-integers](https://github.com/Yash-del-beep/leetcode/tree/main/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3227-vowels-game-in-a-string](https://github.com/Yash-del-beep/leetcode/tree/master/3227-vowels-game-in-a-string) |
 | [3360-stone-removal-game](https://github.com/Yash-del-beep/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Yash-del-beep/leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2999-count-the-number-of-powerful-integers](https://github.com/Yash-del-beep/leetcode/tree/main/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3229-minimum-operations-to-make-array-equal-to-target](https://github.com/Yash-del-beep/leetcode/tree/main/3229-minimum-operations-to-make-array-equal-to-target/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yash-del-beep/leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Brainteaser
