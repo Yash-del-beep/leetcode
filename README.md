@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Yash-del-beep/leetcode/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/Yash-del-beep/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/Yash-del-beep/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Yash-del-beep/leetcode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/Yash-del-beep/leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1768-merge-strings-alternately](https://github.com/Yash-del-beep/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Yash-del-beep/leetcode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Yash-del-beep/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Yash-del-beep/leetcode/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Yash-del-beep/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0621-task-scheduler](https://github.com/Yash-del-beep/leetcode/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/Yash-del-beep/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/Yash-del-beep/leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Yash-del-beep/leetcode/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
 ## Sorting
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/Yash-del-beep/leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Yash-del-beep/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Yash-del-beep/leetcode/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Yash-del-beep/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Yash-del-beep/leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Yash-del-beep/leetcode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/Yash-del-beep/leetcode/tree/main/2542-maximum-subsequence-score/) | Medium |
