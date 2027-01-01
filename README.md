@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Yash-del-beep/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Yash-del-beep/leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Yash-del-beep/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0278-first-bad-version](https://github.com/Yash-del-beep/leetcode/tree/main/0278-first-bad-version/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -457,4 +458,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/Yash-del-beep/leetcode/tree/main/3034-number-of-subarrays-that-match-a-pattern-i/) | Medium |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Yash-del-beep/leetcode/tree/main/3036-number-of-subarrays-that-match-a-pattern-ii/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Yash-del-beep/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
